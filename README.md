@@ -12,6 +12,8 @@ Maquette front-end en HTML, CSS et JavaScript, basée sur le cahier des charges 
 - Les saisies vérifient notamment les doublons de CIN et d’immatriculation, les conflits de planning, la catégorie du véhicule et le solde disponible.
 - Le module Paiements affiche un seul dossier sélectionné à la fois : forfait, versements et reste à payer.
 - Dans l’espace candidat, seul son propre historique est visible et aucun bouton d’ajout de versement n’est proposé. Les rôles administratrice, secrétaire et moniteur peuvent enregistrer un versement.
+- Les examens sont présentés dossier par dossier ; le candidat voit uniquement ses propres épreuves et résultats.
+- Les notifications visibles dans l’espace candidat sont limitées à son dossier. L’ajout d’un paiement ou d’un examen par l’équipe génère un message destiné au candidat concerné.
 - Les formulaires d’ajout et de modification sont disponibles depuis les boutons d’action des tableaux.
 - Essayez une double réservation dans le planning pour voir le contrôle de conflit.
 - Les changements sont conservés dans le stockage local de ce navigateur. Pour revenir aux données de démonstration initiales, effacez les données de site du navigateur pour cette maquette.

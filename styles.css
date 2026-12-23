@@ -92,3 +92,7 @@ body{font-size:14px}.page-head p{font-size:12px}.button{font-size:11px}.card-tit
 :root[data-theme="dark"] .candidate-payment-summary .candidate-due b{color:#efb77e}
 @media(max-width:700px){.candidate-payment-card{margin-top:10px}.candidate-payment-summary{padding:3px 12px 12px;gap:7px}.candidate-payment-summary>span{padding:9px 8px}.candidate-payment-summary b{font-size:12px}}
 @media(max-width:380px){.candidate-payment-summary{grid-template-columns:1fr}.candidate-payment-summary>span{display:flex;align-items:center;justify-content:space-between}}
+.exam-focus{padding:15px 17px;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:14px}.exam-picker{display:grid;gap:5px;min-width:min(290px,45%);font-size:9px;color:#899792}.exam-picker select{border:1px solid #e1e9e5;border-radius:7px;background:#fff;color:#40554f;padding:9px 11px;font:600 11px 'DM Sans',sans-serif;max-width:100%}.candidate-exam-card{margin-top:14px;overflow:hidden}
+:root[data-theme="dark"] .exam-picker{color:#a5b4ad}
+:root[data-theme="dark"] .exam-picker select{background:#121c18;border-color:#34443e;color:#e3ece8}
+@media(max-width:700px){.exam-focus{align-items:stretch;flex-direction:column;gap:13px;padding:13px}.exam-picker{min-width:0;width:100%}.candidate-exam-card{margin-top:10px}}
