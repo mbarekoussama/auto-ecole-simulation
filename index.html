@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f8">
+  <title>Motiva — Gestion auto-école</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Motiva, accueil">
+        <span class="brand-mark">M<span>•</span></span>
+        <span><b>motiva</b><small>ÉCOLE DE CONDUITE</small></span>
+      </a>
+      <div class="side-label">MENU PRINCIPAL</div>
+      <nav class="nav-list" id="navigation" aria-label="Navigation principale"></nav>
+      <div class="side-bottom">
+        <div class="help-card"><span class="help-icon">✳</span><b>Besoin d’aide ?</b><p>Consultez le guide de prise en main.</p><button class="help-link" data-action="help">Ouvrir le guide <span>↗</span></button></div>
+        <button class="profile-mini" data-action="profile"><span class="avatar avatar-ink">NB</span><span><b>Nour Ben Salem</b><small>Administratrice</small></span><span class="dots">•••</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Ouvrir le menu">☰</button>
+        <div class="breadcrumbs"><span>Auto-école</span><span class="crumb-sep">/</span><b id="crumbCurrent">Vue d’ensemble</b></div>
+        <div class="top-actions">
+          <label class="role-select"><span class="role-dot"></span><select id="roleSwitcher" aria-label="Simuler un rôle"><option value="admin">Administratrice</option><option value="secretary">Secrétaire</option><option value="instructor">Moniteur</option><option value="candidate">Candidat</option></select><span class="chevron">⌄</span></label>
+          <button class="icon-button" data-page="notifications" aria-label="Notifications">♧<i class="notification-dot"></i></button>
+          <span class="top-avatar">NB</span>
+        </div>
+      </header>
+
+      <section class="page-wrap" id="pageContent" aria-live="polite"></section>
+      <footer class="footer"><span>Motiva · Maquette de démonstration</span><span>Données fictives · Version de validation 1.0</span></footer>
+    </main>
+  </div>
+  <div id="modalRoot"></div>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
